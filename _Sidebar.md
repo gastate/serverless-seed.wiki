@@ -1,4 +1,4 @@
-* [[Local-Setup]]
+* [[Local Setup]]
  * [[Linux]]
  * [[OSX]]
  * [[Windows]]
