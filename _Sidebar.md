@@ -1,4 +1,4 @@
-* [[Setup]]
+* [[Setupa]]
  * [[Linux]]
  * [[OSX]]
  * [[Windows]]
