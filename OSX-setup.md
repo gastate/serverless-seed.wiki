@@ -6,14 +6,14 @@
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. ** Install [Git](https://git-scm.com/downloads) **
+2. **Install [Git](https://git-scm.com/downloads)**
 
   * Run the below command in the terminal
 ```sh
 brew install git
 ```
 
-3. ** Install [NVM](https://github.com/creationix/nvm) **
+3. **Install [NVM](https://github.com/creationix/nvm)**
 
   * Nvm stands for node version manager. It lets you easily run multiple versions of node
   * Install via brew by running the commands below in the terminal
@@ -26,7 +26,7 @@ echo source $(brew --prefix nvm)/nvm.sh >> ~/.bash_profile
 source ~/.bash_profile
 ```
 
-4. ** Install [NodeJS](https://nodejs.org/en/) **
+4. **Install [NodeJS](https://nodejs.org/en/)**
 
   * npm comes with NodeJS
   * Install via nvm by running the command below in the terminal
@@ -35,7 +35,7 @@ nvm install stable
 nvm alias default stable
 ```
 
-5. ** Install npm global packages **
+5. **Install npm global packages**
   * Run the below commands in the terminal
 '''sh
 npm i -g serverless mocha istanbul
@@ -45,7 +45,7 @@ npm i -g serverless mocha istanbul
 npm run globals
 ```
 
-6. ** Install [aws cli](http://docs.aws.amazon.com/cli/latest/userguide/installing.html) **
+6. **Install [aws cli](http://docs.aws.amazon.com/cli/latest/userguide/installing.html)**
   * via pip (a package manager for python)
   * Run the below command in the terminal
 ```sh
@@ -56,7 +56,7 @@ sudo pip install awscli
 brew install python
 ```
 
-7.  ** Install [visual studio code](http://code.visualstudio.com/Download) **
+7. **Install [visual studio code](http://code.visualstudio.com/Download)**
   * Free, cross-platform ide/editor from Microsoft
   * Follow instructions in link about
 
