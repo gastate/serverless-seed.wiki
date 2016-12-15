@@ -36,6 +36,7 @@ nvm alias default stable
 ```
 
 5. **Install npm global packages**
+
   * Run the below commands in the terminal
 '''sh
 npm i -g serverless mocha istanbul
@@ -46,6 +47,7 @@ npm run globals
 ```
 
 6. **Install [aws cli](http://docs.aws.amazon.com/cli/latest/userguide/installing.html)**
+
   * via pip (a package manager for python)
   * Run the below command in the terminal
 ```sh
@@ -57,6 +59,7 @@ brew install python
 ```
 
 7. **Install [visual studio code](http://code.visualstudio.com/Download)**
+
   * Free, cross-platform ide/editor from Microsoft
   * Follow instructions in link about
 
