@@ -1,4 +1,5 @@
 The cli will want your aws keys. Follow the below to configure aws cli.
+
 1. Get your key from aws management console
   * Console > IAM > Users > your user > Security credentials > Create access key
 
