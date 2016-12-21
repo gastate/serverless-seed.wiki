@@ -5,6 +5,7 @@ The below assumes you are using a distro (like Ubuntu) that has apt-get. You may
  ```sh
  sudo apt-get update
  sudo apt-get install git
+ git config core.ignorecase false
  ```
 
 2. **Install [NVM](https://github.com/creationix/nvm)**

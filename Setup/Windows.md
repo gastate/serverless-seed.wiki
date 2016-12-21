@@ -1,5 +1,10 @@
 1. **Install [Git](https://git-scm.com/downloads)**
   * Use the downloaded installer from link above
+  * Run the following from cmd:
+
+    ```sh
+    git config core.ignorecase false
+    ```
 
 2. **Install [NodeJS](https://nodejs.org/en/)**
   * npm comes with NodeJS

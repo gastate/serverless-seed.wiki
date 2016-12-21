@@ -9,6 +9,7 @@
   * Run the below command in the terminal
  ```sh
  brew install git
+ git config core.ignorecase false
  ```
 
 3. **Install [NVM](https://github.com/creationix/nvm)**
