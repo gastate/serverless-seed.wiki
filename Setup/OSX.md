@@ -47,6 +47,10 @@
   * Run the below command in the terminal
   ```sh
   sudo pip install awscli
+
+Note:  If there's an error when running aws --version, run this command to install awscli
+sudo -H pip install awscli --upgrade --ignore-installed six
+
   ```
   * If pip is not found run the below command first
  ```sh
